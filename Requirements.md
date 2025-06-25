@@ -41,6 +41,15 @@
 
 ***
 
-miscellaneous
+Setup:
+> - [ci/cd-compilation (#31)](https://github.com/Garage-web-app/The-Garage/issues/31)
+> - [readMe (#32)](https://github.com/Garage-web-app/The-Garage/issues/32)
+> - [containment-and-architectures (#33)](https://github.com/Garage-web-app/The-Garage/issues/33)
+> - [unit-testing (#34)](https://github.com/Garage-web-app/The-Garage/issues/34)
+> - [prototype (#35)](https://github.com/Garage-web-app/The-Garage/issues/35)
+
+***
+
+Miscellaneous:
 >- [notifications (#29)](https://github.com/Garage-web-app/The-Garage/issues/29)
 >- [report-and-block (#30)](https://github.com/Garage-web-app/The-Garage/issues/30)
