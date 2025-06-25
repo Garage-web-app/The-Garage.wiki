@@ -7,7 +7,7 @@
 ***
 
 2. As a user, I want to be able to handle my account and profile, so that I can use the system services.
-> - [account-creation (#7)](https://github.com/Garage-web-app/The-Garage/issues/7)<
+> - [account-creation (#7)](https://github.com/Garage-web-app/The-Garage/issues/7)
 > - [account-login (#8)](https://github.com/Garage-web-app/The-Garage/issues/8)
 > - [account-logout (#9)](https://github.com/Garage-web-app/The-Garage/issues/9)
 > - [account-edit (#10)](https://github.com/Garage-web-app/The-Garage/issues/10)
