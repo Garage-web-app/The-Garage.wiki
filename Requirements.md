@@ -1,3 +1,12 @@
+Setup:
+> - [ci/cd-compilation (#31)](https://github.com/Garage-web-app/The-Garage/issues/31)
+> - [readMe (#32)](https://github.com/Garage-web-app/The-Garage/issues/32)
+> - [containment-and-architectures (#33)](https://github.com/Garage-web-app/The-Garage/issues/33)
+> - [unit-testing (#34)](https://github.com/Garage-web-app/The-Garage/issues/34)
+> - [prototype (#35)](https://github.com/Garage-web-app/The-Garage/issues/35)
+
+***
+
 1. As a seller, I want to be able to handle ads so that I can sell my car.
 > - [ad-creation (#2)](https://github.com/Garage-web-app/The-Garage/issues/2)
 > - [viewing-owned-ad (#3)](https://github.com/Garage-web-app/The-Garage/issues/3)
@@ -38,15 +47,6 @@
 > - [chatting (#26)](https://github.com/Garage-web-app/The-Garage/issues/26)
 > - [chat-overview (#27)](https://github.com/Garage-web-app/The-Garage/issues/27)
 > - [profile-view (#28)](https://github.com/Garage-web-app/The-Garage/issues/28)
-
-***
-
-Setup:
-> - [ci/cd-compilation (#31)](https://github.com/Garage-web-app/The-Garage/issues/31)
-> - [readMe (#32)](https://github.com/Garage-web-app/The-Garage/issues/32)
-> - [containment-and-architectures (#33)](https://github.com/Garage-web-app/The-Garage/issues/33)
-> - [unit-testing (#34)](https://github.com/Garage-web-app/The-Garage/issues/34)
-> - [prototype (#35)](https://github.com/Garage-web-app/The-Garage/issues/35)
 
 ***
 
