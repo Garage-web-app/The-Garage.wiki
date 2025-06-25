@@ -42,5 +42,5 @@
 ***
 
 miscellaneous
-- [notifications (#29)](https://github.com/Garage-web-app/The-Garage/issues/29)
-- [report-and-block (#30)](https://github.com/Garage-web-app/The-Garage/issues/30)
+>- [notifications (#29)](https://github.com/Garage-web-app/The-Garage/issues/29)
+>- [report-and-block (#30)](https://github.com/Garage-web-app/The-Garage/issues/30)
