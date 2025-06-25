@@ -32,14 +32,15 @@
 > - [diagnostics (#23)](https://github.com/Garage-web-app/The-Garage/issues/23)
 
 ***
+
 5. As a buyer, I want to be able to look at ads and show interest in cars, so that I can buy a car if I reach an agreement
 > - [ad-viewing (#25)](https://github.com/Garage-web-app/The-Garage/issues/25)
 > - [chatting (#26)](https://github.com/Garage-web-app/The-Garage/issues/26)
 > - [chat-overview (#27)](https://github.com/Garage-web-app/The-Garage/issues/27)
 > - [profile-view (#28)](https://github.com/Garage-web-app/The-Garage/issues/28)
 
+***
+
 miscellaneous
 - [notifications (#29)](https://github.com/Garage-web-app/The-Garage/issues/29)
 - [report-and-block (#30)](https://github.com/Garage-web-app/The-Garage/issues/30)
-
-
