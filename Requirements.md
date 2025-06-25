@@ -18,7 +18,7 @@
 
 3. As a user, I want the system to provide information about itself, so that I know how to use it and what it is used for.
 > - [home-page(#14)](https://github.com/Garage-web-app/The-Garage/issues/14)
-> - [navbar (#14)](https://github.com/Garage-web-app/The-Garage/issues/15)
+> - [navbar (#15)](https://github.com/Garage-web-app/The-Garage/issues/15)
 > - [ad-policies (#16)](https://github.com/Garage-web-app/The-Garage/issues/16)
 > - [admin-support (#17)](https://github.com/Garage-web-app/The-Garage/issues/17)
 
